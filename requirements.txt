@@ -1,0 +1,25 @@
+# Backend
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+
+# Frontend
+streamlit
+requests
+
+# AI
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+langgraph
+
+# Document reading
+pypdf
+docx2txt
+pandas
+openpyxl
